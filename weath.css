@@ -1,0 +1,69 @@
+body{
+    background-image: url("https://pngmagic.com/webp_images/solid-light-blue-background.webp");
+    background-repeat: no-repeat;
+    background-size: 10000px;
+}
+input{
+    border:none;
+    outline:none;
+    border-bottom:2px solid black;
+    background:transparent;
+
+    padding:10px;
+    width:250px;
+    font-size:18px;
+}
+#on{
+     color: white;
+  text-shadow: 2px 2px 5px black;
+}
+#result{
+     margin-top: 20px;
+  font-size: 22px;
+  color: blue;
+  font-weight: bold;
+  text-align: center;
+   text-shadow: 2px 2px 5px pink;
+    margin: 30px auto;
+  padding: 20px;
+  width: 320px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  font-family: Arial, sans-serif;
+
+   
+
+}
+.hi{
+    background-color: brown;
+    
+}
+.hi:hover{
+    color:antiquewhite;
+    cursor: pointer;
+
+}
+
+.city {
+  font-size: 26px;
+  font-weight: bold;
+  color: #003366;
+}
+
+.temp {
+  font-size: 42px;
+  font-weight: bold;
+  color: #ff6600;
+}
+
+#o{
+   position: fixed;
+    bottom: 20px;        /* keezha irunthu distance */
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+}
